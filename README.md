@@ -23,6 +23,10 @@ todo-list/
 ├── script.js      
 └── README.md 
 
-
+# How to Run the Project
+1. Clone the repository.
+2. Open the project folder.
+3. Open index.html in your web browser.
+4. Start adding, completing, and deleting your tasks!
 
 
