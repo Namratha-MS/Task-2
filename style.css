@@ -135,20 +135,4 @@ li{
       h1 {
         font-size: 25px;
     }
-    .input-section {
-        flex-direction: column;
-    }
-
-    #addBtn {
-        width: 100%;
-    }
-
-    li {
-        flex-wrap: wrap;
-    }
-
-    .task-text {
-        flex-basis: 100%;
-        margin-bottom: 5px;
-    }
 }
